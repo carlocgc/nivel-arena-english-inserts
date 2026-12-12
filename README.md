@@ -4,7 +4,7 @@
 
 Printable English rules-text slips for Nivel Arena cards. Cut them out and slide them into the sleeve in front of the card.
 
-![Sets](https://img.shields.io/badge/sets-26-blue) ![A4, print at 100%](https://img.shields.io/badge/paper-A4%20%C2%B7%20100%25-informational) ![Last update](https://img.shields.io/github/last-commit/carlocgc/nivel-arena-english-inserts/main?label=last%20update) ![Unofficial fan project](https://img.shields.io/badge/unofficial-fan%20project-lightgrey)
+![Sets](https://img.shields.io/badge/sets-27-blue) ![A4, print at 100%](https://img.shields.io/badge/paper-A4%20%C2%B7%20100%25-informational) ![Last update](https://img.shields.io/github/last-commit/carlocgc/nivel-arena-english-inserts/main?label=last%20update) ![Unofficial fan project](https://img.shields.io/badge/unofficial-fan%20project-lightgrey)
 
 <img src="images/examples.png" width="560" alt="The same card from no-rarities / bottom-aligned and all-rarities / top-aligned, with the rarity highlighted">
 
@@ -36,7 +36,7 @@ text, and `all-rarities` with `top-aligned` text and the rarity highlighted.
 
 | Set | Name | Cards | No rarities | All rarities |
 |:---:|:---:|:---:|:---:|:---:|
-| BT09 | Indigo and Clear Skies | 81 | [bottom](no-rarities/bottom-aligned/BT09.pdf) / [top](no-rarities/top-aligned/BT09.pdf) | [bottom](all-rarities/bottom-aligned/BT09.pdf) / [top](all-rarities/top-aligned/BT09.pdf) |
+| BT09 | The Calm After the Storm | 81 | [bottom](no-rarities/bottom-aligned/BT09.pdf) / [top](no-rarities/top-aligned/BT09.pdf) | [bottom](all-rarities/bottom-aligned/BT09.pdf) / [top](all-rarities/top-aligned/BT09.pdf) |
 | BT08 | Wave to You | 85 | [bottom](no-rarities/bottom-aligned/BT08.pdf) / [top](no-rarities/top-aligned/BT08.pdf) | [bottom](all-rarities/bottom-aligned/BT08.pdf) / [top](all-rarities/top-aligned/BT08.pdf) |
 | BT07 | Eve Protocol | 88 | [bottom](no-rarities/bottom-aligned/BT07.pdf) / [top](no-rarities/top-aligned/BT07.pdf) | [bottom](all-rarities/bottom-aligned/BT07.pdf) / [top](all-rarities/top-aligned/BT07.pdf) |
 | BT06 | Golden Tamago | 84 | [bottom](no-rarities/bottom-aligned/BT06.pdf) / [top](no-rarities/top-aligned/BT06.pdf) | [bottom](all-rarities/bottom-aligned/BT06.pdf) / [top](all-rarities/top-aligned/BT06.pdf) |
@@ -45,6 +45,7 @@ text, and `all-rarities` with `top-aligned` text and the rarity highlighted.
 | BT03 | Unbreakable | 85 | [bottom](no-rarities/bottom-aligned/BT03.pdf) / [top](no-rarities/top-aligned/BT03.pdf) | [bottom](all-rarities/bottom-aligned/BT03.pdf) / [top](all-rarities/top-aligned/BT03.pdf) |
 | BT02 | The Kingdom | 81 | [bottom](no-rarities/bottom-aligned/BT02.pdf) / [top](no-rarities/top-aligned/BT02.pdf) | [bottom](all-rarities/bottom-aligned/BT02.pdf) / [top](all-rarities/top-aligned/BT02.pdf) |
 | BT01 | Encounter | 81 | [bottom](no-rarities/bottom-aligned/BT01.pdf) / [top](no-rarities/top-aligned/BT01.pdf) | [bottom](all-rarities/bottom-aligned/BT01.pdf) / [top](all-rarities/top-aligned/BT01.pdf) |
+| SB03 | Brown Dust 2 | 60 | [bottom](no-rarities/bottom-aligned/SB03.pdf) / [top](no-rarities/top-aligned/SB03.pdf) | [bottom](all-rarities/bottom-aligned/SB03.pdf) / [top](all-rarities/top-aligned/SB03.pdf) |
 | SB02 | Eternal Return | 65 | [bottom](no-rarities/bottom-aligned/SB02.pdf) / [top](no-rarities/top-aligned/SB02.pdf) | [bottom](all-rarities/bottom-aligned/SB02.pdf) / [top](all-rarities/top-aligned/SB02.pdf) |
 | SB01 | Goddess of Victory: NIKKE | 60 | [bottom](no-rarities/bottom-aligned/SB01.pdf) / [top](no-rarities/top-aligned/SB01.pdf) | [bottom](all-rarities/bottom-aligned/SB01.pdf) / [top](all-rarities/top-aligned/SB01.pdf) |
 | ST14 | Sisterhood | 17 | [bottom](no-rarities/bottom-aligned/ST14.pdf) / [top](no-rarities/top-aligned/ST14.pdf) | [bottom](all-rarities/bottom-aligned/ST14.pdf) / [top](all-rarities/top-aligned/ST14.pdf) |
@@ -76,8 +77,6 @@ for the work behind every slip.
 Nivel Arena is a trading card game developed by Gemblo Company and published by
 Daewon Media. This is an unofficial fan project. It is not affiliated with or endorsed
 by either company. Card names, game text and artwork belong to their owners.
-
-The PDFs are shared with the author's permission. They may be downloaded and printed for personal use. Redistributing or republishing them requires permission. The README and slip layouts are all rights reserved.
 
 ## Fonts
 
